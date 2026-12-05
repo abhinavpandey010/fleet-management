@@ -23,7 +23,7 @@
   },
   {
    "fieldname": "phone_number",
-   "fieldtype": "Data",
+   "fieldtype": "Phone",
    "in_list_view": 1,
    "label": "Phone Number",
    "reqd": 1
@@ -50,7 +50,7 @@
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-05 00:09:32.159600",
+ "modified": "2026-12-05 19:46:15.659334",
  "modified_by": "Administrator",
  "module": "Fleet Management",
  "name": "Customer",
